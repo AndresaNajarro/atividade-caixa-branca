@@ -2,7 +2,7 @@
 
 **Aluna:** Andresa Cristina Najarro de Campos
 
-**Professor(a):** Daniel Ohata
+**Professor:** Daniel Ohata
 
 ## 1. Introdução e Identificação do Cenário
 Este repositório contém a análise estática, modelagem de fluxo de controle, cálculo de complexidade ciclomática, refatoração e testes do código legado do **Cenário 3 (Processamento de Pedidos)**. Os dois métodos principais analisados são `calcularAcrescimo` e `processar`. O código original foi mantido intacto na pasta `original/`, e a versão corrigida encontra-se em `revisado/`.
