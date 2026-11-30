@@ -34,11 +34,11 @@ Abaixo estão os diagramas de fluxo de controle para os dois métodos principais
 
 Convenções adotadas: Os nós representam comandos ou decisões. As arestas representam o fluxo de execução. O bloco try/catch do método processar foi modelado de forma a representar o desvio de exceção para o nó do catch.
 
-4.1 Método calcularAcrescimo
+### 4.1 Método calcularAcrescimo
 
 ![Grafo calcularAcrescimo](diagramas/grafo_calcularAcrescimo.png)
 
-4.2 Método processar
+### 4.2 Método processar
 
 ![Grafo processar](diagramas/grafo_processar.png)
 
@@ -46,7 +46,7 @@ Convenções adotadas: Os nós representam comandos ou decisões. As arestas rep
 
 Utilizando a fórmula V(G) = E - N + 2P (onde P=1 para um componente conectado).
 
-5.1 Método calcularAcrescimo
+### 5.1 Método calcularAcrescimo
 N (Nós) = 11
 
 E (Arestas) = 12
@@ -55,7 +55,7 @@ P (Componentes) = 1
 
 V(G) = 12 - 11 + 2 = 3
 
-5.2 Método processar
+### 5.2 Método processar
 N (Nós) = 18
 
 E (Arestas) = 25
