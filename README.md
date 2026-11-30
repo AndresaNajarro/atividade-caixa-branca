@@ -118,6 +118,9 @@ C9: total < 0 (Caminho teórico estrutural, inalcançável com as regras atuais)
 | **Estado Global** | Se uma exceção ocorresse, o método `processar` retornava o `aprovado` da chamada anterior. | O estado é controlado de forma explícita em todos os fluxos de retorno. | Resultados corretos em chamadas sequenciais. |
 | **Complexidade V(G)** | `calcularAcrescimo` V(G)=3 e `processar` V(G)=9. | `calcularAcrescimo` V(G)=4 e `processar` V(G)=5. | A complexidade foi distribuída, tornando o código mais fácil de manter e testar. |
 
+### Justificativa das Alterações:
+As alterações foram motivadas pela necessidade de tornar o código mais robusto, seguro e previsível. A remoção do bloco `catch` vazio foi essencial para evitar que falhas críticas passassem despercebidas, o que poderia resultar em cobranças incorretas sem qualquer rastreabilidade. A validação antecipada dos parâmetros de entrada (como `null` e valores negativos) impede que dados inválidos causem exceções não tratadas (`NullPointerException`), garantindo que o sistema falhe de forma controlada e clara. Por fim, a alteração no `default` do `switch` assegura que formas de pagamento inválidas não sejam silenciosamente tratadas como zero, prevenindo prejuízos financeiros e erros de digitação que afetariam a regra de negócio.
+
 ## 9. Limitações
 Os testes foram implementados em um método main simples (sem uso de frameworks como JUnit), mas atendem ao requisito de reprodutibilidade.
 
