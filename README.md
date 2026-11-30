@@ -42,6 +42,8 @@ Convenções adotadas: Os nós representam comandos ou decisões. As arestas rep
 
 ![Grafo processar](diagramas/grafo_processar.png)
 
+Arestas Excepcionais Modeladas: No método processar, as arestas de exceção partem dos nós onde podem ocorrer NullPointerException (no acesso a precos.length e na chamada de calcularAcrescimo) em direção ao nó do catch. O bloco try/catch foi representado como um desvio do fluxo normal para o tratamento de erro.
+
 ## 5. Cálculo da Complexidade Ciclomática V(G)
 
 Utilizando a fórmula V(G) = E - N + 2P (onde P=1 para um componente conectado).
@@ -95,6 +97,8 @@ C9: total < 0 (Caminho teórico estrutural, inalcançável com as regras atuais)
 
 ## 7. Matriz de Casos de Teste e Resultados
 
+Os testes cobrem casos normais (T1, T6), limites (T2 e T3, onde a quantidade de parcelas muda o cálculo) e entradas inválidas/erros (T4, T5, T8, T9 e T10).
+
 | ID | Método | Entrada | Resultado Esperado | Resultado Observado | Situação |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | T1 | calcularAcrescimo | "PIX", 100, 1 | 0.0 | 0.0 | Passou |
@@ -127,6 +131,8 @@ Os testes foram implementados em um método main simples (sem uso de frameworks 
 O caminho C9 do método processar (total < 0) não pôde ser testado dinamicamente, pois as regras de negócio não permitem que o total seja negativo.
 
 A versão revisada não utiliza conexão com banco de dados real, o que não se aplica a este cenário.
+
+Caminhos difíceis de induzir e Test Doubles: O caminho C9 (onde total < 0) é inalcançável com as regras atuais, sendo apenas estrutural. Para testar caminhos de exceção que dependem de fatores externos (como falhas de conexão ou dados corrompidos), a estratégia adequada seria o uso de Test Doubles (Mocks e Stubs), simulando o comportamento de dependências externas para forçar a execução do bloco catch e validar o tratamento de erros.
 
 ## 10. Conclusão e Referências
 A atividade permitiu aplicar técnicas de caixa branca para identificar falhas críticas em um código legado. A refatoração removeu vícios de programação (como o catch vazio) e adicionou validações robustas. O código final está mais seguro contra falhas, mais legível e com testes que comprovam sua eficácia.
