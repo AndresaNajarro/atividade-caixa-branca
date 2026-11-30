@@ -1,6 +1,6 @@
 # Relatório Técnico — Atividade Caixa Branca (Cenário 3: Processamento de Pedidos)
 
-**Aluno(a):** Andresa Cristina Najarro de Campos
+**Aluna:** Andresa Cristina Najarro de Campos
 
 **Professor(a):** Daniel Ohata
 
